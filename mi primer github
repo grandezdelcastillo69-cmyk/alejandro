@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Declaración de amor</title>
+    <style>
+        .declaracion {
+            position: relative;
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 100px;
+        }
+        .no {
+            position: absolute;
+            font-size: 48px;
+            font-weight: bold;
+            color: red;
+            animation: mover 2s infinite;
+        }
+        @keyframes mover {
+            0% {
+                transform: translateX(0);
+            }
+            50% {
+                transform: translateX(100px);
+            }
+            100% {
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="declaracion">
+        Te amo más que ayer, pero menos que mañana...
+        <span class="no">NO</span>
+    </div>
+</body>
+</html>
